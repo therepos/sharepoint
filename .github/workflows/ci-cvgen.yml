@@ -6,7 +6,7 @@ on:
       - main
     paths:
       - 'cvgen/**'
-      - '.github/workflows/cvgen.yml'
+      - '.github/workflows/ci-cvgen.yml'
   pull_request:
     paths:
       - 'cvgen/**'
@@ -30,7 +30,7 @@ jobs:
         id: version
         run: |
           DATE=$(date +'%Y.%m.%d')
-          COUNT=$(git rev-list --count HEAD -- cvgen/ .github/workflows/cvgen.yml)
+          COUNT=$(git rev-list --count HEAD -- cvgen/ .github/workflows/cvgen.yml .github/workflows/ci-cvgen.yml)
           echo "VERSION=${DATE}.${COUNT}" >> $GITHUB_OUTPUT
 
       - name: Set up Docker Buildx

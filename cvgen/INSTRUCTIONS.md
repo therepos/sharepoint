@@ -21,7 +21,7 @@ A web app for generating CV/Annex E documents (and other Word forms) from a stru
 sharepoint/                              # repo root
 ├── README.md
 ├── .gitignore
-├── .github/workflows/cvgen.yml          # build → push to ghcr.io/<owner>/cvgen
+├── .github/workflows/ci-cvgen.yml       # build → push to ghcr.io/<owner>/cvgen
 └── cvgen/                               # this app
     ├── README.md                        # user-facing setup + deploy
     ├── INSTRUCTIONS.md                  # this file
