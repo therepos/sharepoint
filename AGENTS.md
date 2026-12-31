@@ -49,3 +49,9 @@ These apply in every therepos repo. This repo's own rules, outside this block, w
 - Subscribe the session to PR activity (`subscribe_pr_activity`) so CI failures and review comments wake this conversation.
 - The user merges PRs themselves. Always end the turn that opened the PR with a clear, single line containing the PR URL like `Merge here: <url>`, so the user can click straight through.
 - For follow-up commits to an open PR, end the turn with `Updated PR #N: <url> — ready to merge` so the merge link stays visible.
+
+## Conventions
+
+- One folder per project at repo root.
+- Each project has its own `README.md` and pipeline.
+- Docker images published to `ghcr.io/<owner>/<project>:latest`.
